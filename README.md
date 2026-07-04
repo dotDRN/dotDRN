@@ -13,6 +13,7 @@ Technologies I’ve worked with through projects and continue to learn and impro
 - Prisma, Tailwind CSS 
 
 ### Featured Projects
+- **Student Management System** - A student program management and administration system.
 - **Dentwise** – AI voice assistant & appointment booking platform  
 - **Streamify** – Real-time video calling application  
 - **Real-Time Chat App** – WebSocket-based messaging system  
