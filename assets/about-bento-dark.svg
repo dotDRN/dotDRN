@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="232" viewBox="0 0 1000 232" role="img">
+  <title>About Dibyaranjan Prusty and Core Focus Areas — Agentic AI, Full-Stack SaaS, Desktop &amp; Real-Time Systems.</title>
+
+  <!-- Left Tile: About Me -->
+  <rect x="0.5" y="0.5" width="546" height="231" rx="16" fill="#0F141D" stroke="#232D3F"/>
+  <text x="30" y="38" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="700" fill="#818CF8" letter-spacing="1.4">ABOUT ME</text>
+
+  <text x="30" y="74" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="500" fill="#F8FAFC">I enjoy building practical software end-to-end —</text>
+  <text x="30" y="99" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#CBD5E1">from local-first AI desktop tools to multi-tenant cloud SaaS.</text>
+  <text x="30" y="130" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#CBD5E1">I care about clean architecture, solid engineering fundamentals,</text>
+  <text x="30" y="155" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#CBD5E1">and shipping products that actually feel fast and thoughtful.</text>
+
+  <!-- Bottom highlights inside About tile -->
+  <path d="M30 176H516" stroke="#1B2434"/>
+  <circle cx="38" cy="202" r="3.5" fill="#818CF8"/>
+  <text x="50" y="206" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11.5" fill="#8A99B0">B.Tech Computer Engineering</text>
+  <circle cx="274" cy="202" r="3.5" fill="#34D399"/>
+  <text x="286" y="206" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11.5" fill="#8A99B0">Shipping CraftDesk &amp; EdBase</text>
+
+  <!-- Right Tile: Core Focus -->
+  <rect x="562.5" y="0.5" width="437" height="231" rx="16" fill="#0F141D" stroke="#232D3F"/>
+  <text x="590" y="38" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="700" fill="#34D399" letter-spacing="1.4">CORE FOCUS</text>
+
+  <!-- Focus Row 1 -->
+  <rect x="590" y="54" width="34" height="34" rx="9" fill="#1A1F3A" stroke="#313A6B"/>
+  <path d="M607 63L609.2 68.8L615 71L609.2 73.2L607 79L604.8 73.2L599 71L604.8 68.8Z" fill="#818CF8"/>
+  <text x="638" y="69" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#F8FAFC">Agentic AI &amp; Local RAG</text>
+  <text x="638" y="88" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11.5" fill="#8A99B0">SQLite FTS5 · Vectors · Ollama · Gemini</text>
+  <path d="M590 104H972" stroke="#1B2434"/>
+
+  <!-- Focus Row 2 -->
+  <rect x="590" y="116" width="34" height="34" rx="9" fill="#0E2620" stroke="#1D4D40"/>
+  <rect x="599" y="125" width="7" height="7" rx="1.5" fill="#34D399"/>
+  <rect x="608" y="125" width="7" height="7" rx="1.5" fill="#34D399" fill-opacity="0.5"/>
+  <rect x="599" y="134" width="7" height="7" rx="1.5" fill="#34D399" fill-opacity="0.5"/>
+  <rect x="608" y="134" width="7" height="7" rx="1.5" fill="#34D399"/>
+  <text x="638" y="131" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#F8FAFC">Full-Stack SaaS Systems</text>
+  <text x="638" y="150" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11.5" fill="#8A99B0">Multi-Tenancy · RBAC · Offline Sync</text>
+  <path d="M590 166H972" stroke="#1B2434"/>
+
+  <!-- Focus Row 3 -->
+  <rect x="590" y="178" width="34" height="34" rx="9" fill="#161E2C" stroke="#273347"/>
+  <rect x="599" y="187" width="16" height="12" rx="2" fill="none" stroke="#22D3EE" stroke-width="1.8"/>
+  <path d="M603 203H611" stroke="#22D3EE" stroke-width="1.8" stroke-linecap="round"/>
+  <text x="638" y="193" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#F8FAFC">Desktop &amp; Real-Time Apps</text>
+  <text x="638" y="212" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11.5" fill="#8A99B0">Tauri v2 · FastAPI · Socket.IO · WebRTC</text>
+</svg>
