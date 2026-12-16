@@ -21,36 +21,39 @@
 <sub>Click either project card below to expand key features and links.</sub>
 
 <details>
-<summary><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-craftdesk-dark.svg"><img src="./assets/project-craftdesk-light.svg" alt="CraftDesk — Local-first agentic writing IDE with Hybrid RAG, 41 AI tools and reviewable diff proposals." width="97%" align="top"></picture></summary>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-craftdesk-dark.svg"><img src="./assets/project-craftdesk-light.svg" alt="CraftDesk — Local-first agentic writing IDE with Hybrid RAG, 41 AI tools and reviewable diff proposals." width="98%" align="top"></picture></summary>
 
-<br>
+<p align="right">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/details-craftdesk-dark.svg">
+    <img src="./assets/details-craftdesk-light.svg" alt="CraftDesk key capabilities: Hybrid Local RAG, Safe Agentic Editing and Diffs, Local Ollama and Cloud Failover, Multi-Format Desktop Engine." width="98%">
+  </picture>
+</p>
 
-> **A privacy-first writing IDE** where your manuscripts stay as real files on disk (`.md`, `.html`, `.docx`, `.rtf`, `.txt`) and AI acts as a reviewable editorial proposal engine.
-
-- **Hybrid Local RAG & Story Memory:** Incremental SHA-256 indexing into SQLite WAL + FTS5 (BM25) and local float32 vectors fused via Reciprocal Rank Fusion (`k=60`), paired with a deterministic 5-tier prompt budgeter.
-- **Safe Agentic Editing & Diffs:** 41 typed editor, filesystem, and memory tools under configurable permission presets (`Standard`, `Review First`, `Turbo`) with word-level and paragraph-hunk diffs (`Accept` / `Reject` / `Undo`).
-- **Offline Ollama + Cloud Failover:** Runs 100% locally via Ollama (`qwen3`, `nomic-embed-text`) or connects to OpenAI, Anthropic, Gemini, and OpenRouter with PBKDF2-HMAC encrypted key storage and automatic failover.
-- **Native Desktop + Multi-Format Engine:** Tauri v2 (Rust), React 19, Meta Lexical, and FastAPI backed by a lossless Canonical Document AST and `469` passing tests.
-
-🔗 **[Open Repository](https://github.com/dotDRN/craftdesk)** · **[Architecture Docs](https://github.com/dotDRN/craftdesk/blob/main/docs/ARCHITECTURE.md)**
+<p align="right">
+  <a href="https://github.com/dotDRN/craftdesk"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-craftdesk-repo-dark.svg"><img src="./assets/btn-craftdesk-repo-light.svg" alt="Open Repository" height="36"></picture></a>&nbsp;
+  <a href="https://github.com/dotDRN/craftdesk/blob/main/docs/ARCHITECTURE.md"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-craftdesk-docs-dark.svg"><img src="./assets/btn-craftdesk-docs-light.svg" alt="Architecture Docs" height="36"></picture></a>
+</p>
 
 </details>
 
 <br>
 
 <details>
-<summary><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-edbase-dark.svg"><img src="./assets/project-edbase-light.svg" alt="EdBase — Multi-tenant, offline-capable academic SaaS with Gemini AI and real-time collaboration." width="97%" align="top"></picture></summary>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-edbase-dark.svg"><img src="./assets/project-edbase-light.svg" alt="EdBase — Multi-tenant, offline-capable academic SaaS with Gemini AI and real-time collaboration." width="98%" align="top"></picture></summary>
 
-<br>
+<p align="right">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/details-edbase-dark.svg">
+    <img src="./assets/details-edbase-light.svg" alt="EdBase key capabilities: Row-Safe Multi-Tenancy, Offline-Capable Sync PWA, Grounded Gemini AI Copilot, Real-Time Collaboration and Cloud." width="98%">
+  </picture>
+</p>
 
-> **A production academic operations SaaS** built for distributed schools, learning centers, and NGOs — deployed live on Render + Supabase.
-
-- **Row-Safe Multi-Tenancy & 9-Role RBAC:** Automatic tenant isolation per request via `AsyncLocalStorage` and Prisma `$extends`, with self-service workspace onboarding and center-scoped access control.
-- **Offline-Capable PWA & Sync Engine:** Tenant/user-partitioned Dexie.js (IndexedDB) stores, Workbox caching, causal outbox with temp-ID remapping, field-level 3-way conflict merging, and QR attendance check-in.
-- **Grounded Gemini AI Copilot & Alerts:** Hybrid RAG across institutional records, 360° student briefings, 30-60-90 day career playbooks, automated nightly risk alerts, and role-based PII redaction.
-- **Real-Time Collaboration:** Tenant-isolated Socket.IO chat, peer-to-peer WebRTC staff meetings, dynamic forms, and 6-sheet Excel reporting (`102` passing tests).
-
-🔗 **[Live App](https://edbase.onrender.com)** · **[Open Repository](https://github.com/dotDRN/edbase)** · **[v2.0.0 Release](https://github.com/dotDRN/edbase/releases)**
+<p align="right">
+  <a href="https://edbase.onrender.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-edbase-live-dark.svg"><img src="./assets/btn-edbase-live-light.svg" alt="Open Live App" height="36"></picture></a>&nbsp;
+  <a href="https://github.com/dotDRN/edbase"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-edbase-repo-dark.svg"><img src="./assets/btn-edbase-repo-light.svg" alt="Open Repository" height="36"></picture></a>&nbsp;
+  <a href="https://github.com/dotDRN/edbase/releases"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-edbase-release-dark.svg"><img src="./assets/btn-edbase-release-light.svg" alt="v2.0.0 Release" height="36"></picture></a>
+</p>
 
 </details>
 

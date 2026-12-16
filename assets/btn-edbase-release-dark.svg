@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="162" height="38" viewBox="0 0 162 38" role="img">
+  <title>v2.0.0 Release</title>
+  <rect x="0.5" y="0.5" width="161" height="37" rx="10" fill="#151C28" stroke="#232D3F"/>
+  <path d="M14 19L19 14L24 19L19 24Z" fill="none" stroke="#CBD5E1" stroke-width="1.6" stroke-linejoin="round"/><circle cx="19" cy="19" r="1.6" fill="#CBD5E1"/>
+  <text x="35" y="23.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#F8FAFC">v2.0.0 Release</text>
+  <path d="M140 15H147.5V22.5M147.5 15L139.5 23" stroke="#CBD5E1" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>

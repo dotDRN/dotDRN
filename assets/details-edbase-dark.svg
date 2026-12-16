@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="286" viewBox="0 0 1000 286" role="img">
+  <title>EdBase — Key Capabilities</title>
+  <defs>
+    <clipPath id="det-clip-EdBase-dark">
+      <rect x="0.5" y="0.5" width="999" height="285" rx="14"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#det-clip-EdBase-dark)">
+    <rect x="0.5" y="0.5" width="999" height="285" rx="14" fill="#0F141D"/>
+    <rect x="0" y="0" width="5" height="286" fill="#34D399" fill-opacity="0.55"/>
+  </g>
+  <rect x="0.5" y="0.5" width="999" height="285" rx="14" fill="none" stroke="#232D3F"/>
+
+  <!-- Header bar -->
+  <text x="28" y="34" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="10.5" font-weight="700" fill="#34D399" letter-spacing="1.4">KEY CAPABILITIES</text>
+  <rect x="786" y="16" width="186" height="24" rx="12" fill="#0E2620" stroke="#1D4D40"/>
+  <text x="879" y="31.5" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="10.5" font-weight="600" fill="#6EE7B7" text-anchor="middle">Live · 102 Tests</text>
+
+  <!-- Crisp 1-line overview -->
+  <text x="28" y="61" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#CBD5E1">Production academic operations platform built for distributed schools, learning centers, and NGOs.</text>
+
+  <!-- 2x2 Feature Grid -->
+  <rect x="28" y="82" width="464" height="84" rx="12" fill="#151C28" stroke="#1B2434"/>
+  <circle cx="46" cy="106" r="3.5" fill="#34D399"/>
+  <text x="58" y="110.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#F8FAFC">Row-Safe Multi-Tenancy</text>
+  <text x="46" y="133" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#CBD5E1">Automatic workspace isolation via AsyncLocalStorage and</text>
+  <text x="46" y="151" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8A99B0">Prisma $extends, self-service onboarding &amp; 9-role RBAC.</text>
+  <rect x="508" y="82" width="464" height="84" rx="12" fill="#151C28" stroke="#1B2434"/>
+  <circle cx="526" cy="106" r="3.5" fill="#34D399"/>
+  <text x="538" y="110.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#F8FAFC">Offline-Capable Sync PWA</text>
+  <text x="526" y="133" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#CBD5E1">Partitioned Dexie.js IndexedDB, Workbox caching, causal</text>
+  <text x="526" y="151" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8A99B0">outbox, 3-way field conflict merge &amp; QR check-in.</text>
+  <rect x="28" y="180" width="464" height="84" rx="12" fill="#151C28" stroke="#1B2434"/>
+  <circle cx="46" cy="204" r="3.5" fill="#34D399"/>
+  <text x="58" y="208.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#F8FAFC">Grounded Gemini AI Copilot</text>
+  <text x="46" y="231" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#CBD5E1">Hybrid RAG across records, 360° briefings, 30-60-90 day</text>
+  <text x="46" y="249" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8A99B0">career playbooks, nightly risk alerts &amp; PII redaction.</text>
+  <rect x="508" y="180" width="464" height="84" rx="12" fill="#151C28" stroke="#1B2434"/>
+  <circle cx="526" cy="204" r="3.5" fill="#34D399"/>
+  <text x="538" y="208.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#F8FAFC">Real-Time Collaboration &amp; Cloud</text>
+  <text x="526" y="231" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#CBD5E1">Tenant-isolated Socket.IO chat, WebRTC staff meetings,</text>
+  <text x="526" y="249" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8A99B0">dynamic forms &amp; Excel exports on Render + Supabase.</text>
+</svg>
